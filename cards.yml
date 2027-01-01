@@ -1,0 +1,13 @@
+cor: rosa                  # rosa, lilas, azul, menta ou uma cor como "#a34b75"
+idioma: en                 # pt ou en
+barra_linguagens: tons     # tons da sua cor, ou as cores do github
+
+faixas:                    # cada faixa tem 1 ou 2 colunas
+  - colunas:
+      - blocos:
+          - tipo: perfil
+            mascote: ["₍ᐢ. .ᐢ₎ ♪", "₍ᐢ. .ᐢ₎", "₍ᐢ- .-ᐢ₎ zz"]   # semana ativa, calma, parada
+          - tipo: atividade
+      - blocos:
+          - tipo: linguagens
+            enfeite: ["꒰", "♡ ꒱"]

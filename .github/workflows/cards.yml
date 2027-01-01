@@ -1,0 +1,20 @@
+name: Cards do README
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  push:
+    branches: [teste-buni]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: cards
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: amanda-lima/buni.blocks@main

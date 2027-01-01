@@ -1,25 +1,24 @@
-<div align="center" > 
-  
-<img align="center" src="https://i.imgur.com/qKqkDgP.png"> 
-</div>
+<p align="center">
+  <img src="https://i.imgur.com/qKqkDgP.png">
+</p>
 
-<div style="display: flex; flex-direction: row;">
-<div width="40%">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amanda-lima/amanda-lima/cards/1a-dark.svg">
+    <img width="400" align="top" alt="Profile, Activity" src="https://raw.githubusercontent.com/amanda-lima/amanda-lima/cards/1a.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amanda-lima/amanda-lima/cards/1b-dark.svg">
+    <img width="400" align="top" alt="Languages" src="https://raw.githubusercontent.com/amanda-lima/amanda-lima/cards/1b.svg">
+  </picture>
+</p>
 
-<img width="390" align="left" src="./metrics/metrics.svg"> 
-</div>
-<div width="40%" >
+<p align="center">
+  <img width="390" align="top" src="./assets/first-text.svg">
+  <img width="390" align="top" src="./assets/second-text.svg">
+</p>
 
-<img align="right" width="390" src="./assets/first-text.svg"> 
-<img width="390" align="right" src="./metrics/spotify.svg"> 
-
-</div>
-</div>
-<br> <br>
-
-
-<div width="40%">
-<img align="left" width="390"  src="./assets/second-text.svg">
-<img align="right" width="390"  src=https://i.imgur.com/OZTKsRD.png>
-<img width="390" src="./metrics/steam.svg"> 
-</div>
+<p align="center">
+  <img width="390" align="top" src="./metrics/spotify.svg">
+  <img width="390" align="top" src="./metrics/steam.svg">
+</p>
