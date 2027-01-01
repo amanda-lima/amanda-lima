@@ -1,0 +1,12 @@
+color: pink                # pink, lilac, blue, mint or any color like "#a34b75"
+language_bar: shades       # shades of your color, or the colors from github
+
+rows:                      # each row has 1 or 2 columns
+  - columns:
+      - blocks:
+          - type: profile
+            mascot: ["₍ᐢ. .ᐢ₎ ♪", "₍ᐢ. .ᐢ₎", "₍ᐢ- .-ᐢ₎ zz"]   # active, calm and idle week
+          - type: activity
+      - blocks:
+          - type: languages
+            ornament: ["꒰", "♡ ꒱"]
