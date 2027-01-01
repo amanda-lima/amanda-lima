@@ -1,12 +1,58 @@
-color: pink                # pink, lilac, blue, mint or any color like "#a34b75"
-language_bar: shades       # shades of your color, or the colors from github
+color: pink
+language_bar: shades
 
-rows:                      # each row has 1 or 2 columns
+rows:
+  - columns:
+      - blocks:
+          - type: image
+            file: assets/ribbon.png
+            alt: Pink ribbon
+            width: 78
+
   - columns:
       - blocks:
           - type: profile
-            mascot: ["₍ᐢ. .ᐢ₎ ♪", "₍ᐢ. .ᐢ₎", "₍ᐢ- .-ᐢ₎ zz"]   # active, calm and idle week
+            mascot: ["₍ᐢ. .ᐢ₎ ♪", "₍ᐢ. .ᐢ₎", "₍ᐢ- .-ᐢ₎ zz"]
           - type: activity
-      - blocks:
           - type: languages
+          - type: music
+            source: spotify
+            limit: 2
+      - blocks:
+          - type: text
+            title: Hello there!
             ornament: ["꒰", "♡ ꒱"]
+            text: |
+              ˖‧ I'm Amanda! 🐇
+
+              ♥︎ Front-end software engineer with 5+ years of experience, currently working in the fintech industry. ʚ💻ɞ
+
+              ♥︎ I graduated in Systems Analysis and Development, and I also hold a postgrad in Front-End Engineering.
+
+              ♥︎ My core stack is React.js, Next.js, TypeScript and Node.js — and I also build BFF layers orchestrating microservices.
+
+              ♥︎ I've worked in microfrontend architectures, regulated environments, and cross-functional teams. ⋆˙⟡♡⟡˙⋆
+
+              ♥︎ I love a good challenge and I'm always curious to learn — every layer of the stack is a chance to grow!
+
+  - columns:
+      - blocks:
+          - type: text
+            title: Here's more about me!
+            ornament: ["꒰", "♡ ꒱"]
+            text: |
+              ♥︎ I've shipped features across fintech, aerospace, and e-commerce — regulated environments included. ☁️
+
+              ♥︎ Right now I'm deep into front-end system design, scalable architectures, and performance optimization.
+
+              ♥︎ Also learning Mandarin Chinese on the side — 你好! 🇨🇳
+
+              ♥︎ And, finally and foremost, I absolutely adore bunnies! ₍ᐢ. .ᐢ₎ฅ ♡
+
+              ꒰ Thank you for your time! 🪽
+          - type: steam
+      - blocks:
+          - type: image
+            file: assets/keyboard.jpg
+            alt: Close-up of a pale pink Japanese keyboard
+            width: 92
