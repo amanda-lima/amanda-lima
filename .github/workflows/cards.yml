@@ -1,0 +1,27 @@
+name: README cards
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  push:
+    paths: [cards.yml, .github/workflows/cards.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: cards
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: amanda-lima/buni.blocks@main
+        with:
+          data_token: ${{ secrets.METRICS_TOKEN }}
+          spotify_client_id: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          spotify_client_secret: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          spotify_refresh_token: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+          steam_user: "76561199084074498"
+          steam_key: ${{ secrets.STEAM_TOKEN }}
